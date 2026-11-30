@@ -1,5 +1,5 @@
 import re
-from collections import Counte
+from collections import Counter
 
 def analyze_text(text):
     words = re.findall(r"\b[\w'-]+\b", text.lower())
